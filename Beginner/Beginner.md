@@ -1,1 +1,12 @@
 Comentarios para los problemas clasificados como Beginner/Principiante
+
+* [1001 - Extremely Basic](https://www.urionlinejudge.com.br/judge/en/problems/view/1001)
+* [1002 - Area of a Circle](https://www.urionlinejudge.com.br/judge/en/problems/view/1002)
+* [1003 - Simple Sum](https://www.urionlinejudge.com.br/judge/en/problems/view/1003)
+* [1004 - Simple Product](https://www.urionlinejudge.com.br/judge/en/problems/view/1004)
+* [1005 - Average 1](https://www.urionlinejudge.com.br/judge/en/problems/view/1005)
+* [1006 - Average 2](https://www.urionlinejudge.com.br/judge/en/problems/view/1006)
+* [1007 - Difference](https://www.urionlinejudge.com.br/judge/en/problems/view/1007)
+* [1008 - Salary](https://www.urionlinejudge.com.br/judge/en/problems/view/1008)
+* [1009 - Salary with Bonus](https://www.urionlinejudge.com.br/judge/en/problems/view/1009)
+* [1010 - Simple Calculate](https://www.urionlinejudge.com.br/judge/en/problems/view/1010)
