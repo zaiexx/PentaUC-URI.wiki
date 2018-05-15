@@ -1,1 +1,1 @@
-# Ad-hoc Sidebar
+# Ad-hoc Side bar
