@@ -6,16 +6,16 @@ Maps son parte de la Standard Template Library STL. La principal característica
 `#include <map> // Librería para trabajar con maps`
 
 * Declaración  
-`map<string, int> dicc; // Crea un _map_ con clave tipo string y valor tipo int. Podemos crear maps con distintos tipos `
+`map<string, int> dicc; // Crea un map con clave tipo string y valor tipo int. Podemos crear maps con distintos tipos `
 
 * Tamaño  
-`int tam = dicc.size(); // Devuelve el total de elementos dentro del _map_ dicc`
+`int tam = dicc.size(); // Devuelve el total de elementos dentro del map dicc`
 
 * Asignación
-`dicc["palabra1"] = 10 // Asigna en el _map_ dicc, la clave _palabra1_ _(string)_ con un valor de _10_ _(int)_`
+`dicc["palabra1"] = 10 // Asigna en el map dicc, la clave "palabra1" (string) con un valor de 10 (int)`
 
 * Borrar  
-`dicc.erase(val); // Borra el elemento cuya clave es _val_ del _map_ dicc`
+`dicc.erase(val); // Borra el elemento cuya clave es val del map dicc`
 
 * Recorrer  
  `map<int>::iterator it; // Debemos crear un iterador para recorrer el map desde principio a fin`  
@@ -24,4 +24,4 @@ Maps son parte de la Standard Template Library STL. La principal característica
  `}`  
 
 * Acceder a un valor  
-`cout << dicc["palabra1"] << endl; // Accede a la clave _palabra1_ y devuelve su valor (10 en este caso)`
+`cout << dicc["palabra1"] << endl; // Accede a la clave "palabra1" y devuelve su valor (10 en este caso)`
